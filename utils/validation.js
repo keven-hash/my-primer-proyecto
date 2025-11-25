@@ -1,10 +1,8 @@
-
 function validarEmail(email) {
-  if (!email || email.trim() === '') {
+  if (!email || email.trim() === "") {
     return false; // Maneja entrada vacía
   }
-  return email.includes('@');
+  return email.includes("@");
 }
 
 module.exports = validarEmail;
-

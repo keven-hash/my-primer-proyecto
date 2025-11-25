@@ -1,3 +1,3 @@
-            const sumar = require("./features/calculator");
+const sumar = require("./features/calculator");
 
 console.log("Resultado:", sumar(5, 3));
